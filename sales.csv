@@ -1,0 +1,16 @@
+Order ID,Order Date,City,Category,Product,Quantity,Price
+201,2026-01-05,Chennai,Electronics,Laptop,1,45000
+202,2026-01-09,Hyderabad,Accessories,Mouse,4,500
+203,2026-01-14,Bangalore,Accessories,Keyboard,2,1200
+204,2026-01-21,Hyderabad,Electronics,Monitor,2,9000
+205,2026-01-28,Chennai,Accessories,Headphones,3,1500
+206,2026-02-03,Bangalore,Electronics,Laptop,2,45000
+207,2026-02-08,Chennai,Accessories,Mouse,5,500
+208,2026-02-12,Hyderabad,Electronics,Monitor,1,9000
+209,2026-02-19,Bangalore,Accessories,Headphones,2,1500
+210,2026-02-25,Hyderabad,Electronics,Laptop,1,45000
+211,2026-03-02,Chennai,Accessories,Keyboard,3,1200
+212,2026-03-07,Bangalore,Electronics,Monitor,3,9000
+213,2026-03-13,Hyderabad,Accessories,Mouse,6,500
+214,2026-03-18,Chennai,Electronics,Laptop,1,45000
+215,2026-03-27,Bangalore,Accessories,Headphones,4,1500
